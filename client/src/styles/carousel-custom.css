@@ -1,0 +1,73 @@
+/* Custom carousel styling */
+.carousel-root {
+  position: relative;
+  height: 100%;
+}
+
+.carousel .slider-wrapper {
+  margin-right: 120px !important;
+}
+
+.carousel .thumbs-wrapper {
+  margin: 0 !important;
+  padding: 0 !important;
+  position: absolute !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 120px !important;
+  height: 100% !important;
+  overflow-y: auto !important;
+  background: rgba(0, 0, 0, 0.03) !important;
+}
+
+.carousel .thumbs {
+  padding: 0 !important;
+  margin: 0 !important;
+  transform: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.carousel .thumb {
+  padding: 0 !important;
+  margin: 4px !important;
+  width: 110px !important;
+  height: 80px !important;
+  border: 2px solid transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.carousel .thumb.selected,
+.carousel .thumb:hover {
+  border-color: #0891b2 !important;
+}
+
+.carousel .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel .control-arrow {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  padding: 20px !important;
+}
+
+.carousel .control-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.carousel .control-dots {
+  margin: 0 !important;
+  padding: 20px !important;
+}
+
+.carousel .control-dots .dot {
+  background: #fff !important;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3) !important;
+  opacity: 0.8 !important;
+}
+
+.carousel .control-dots .dot.selected {
+  background: #0891b2 !important;
+}

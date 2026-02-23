@@ -1,0 +1,98 @@
+.carousel-container {
+  display: flex !important;
+  flex-direction: row !important;
+  height: 384px !important; /* h-96 in Tailwind */
+}
+
+.carousel-main {
+  flex: 1 !important;
+  max-width: calc(100% - 120px) !important;
+}
+
+.carousel .control-arrow {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  padding: 20px !important;
+  z-index: 20 !important;
+}
+
+.carousel .control-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.carousel .thumb {
+  border: 2px solid transparent !important;
+  height: 80px !important;
+  object-fit: cover !important;
+  cursor: pointer !important;
+}
+
+.carousel .thumb.selected {
+  border-color: #0891b2 !important;
+}
+
+.carousel .control-dots {
+  margin: 0 !important;
+  padding: 20px !important;
+}
+
+.carousel .control-dots .dot {
+  background: #fff !important;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3) !important;
+  opacity: 0.8 !important;
+}
+
+.carousel .control-dots .dot.selected {
+  background: #0891b2 !important;
+}
+
+/* Custom layout for thumbnails */
+.carousel .thumbs-wrapper {
+  width: 120px !important;
+  height: 384px !important; /* h-96 in Tailwind */
+  overflow-y: auto !important;
+  background: rgba(0, 0, 0, 0.03) !important;
+  padding: 8px !important;
+}
+
+.carousel .thumbs {
+  padding: 0 !important;
+  margin: 0 !important;
+  transform: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  height: 100% !important;
+}
+
+.carousel .thumb {
+  padding: 0 !important;
+  margin: 4px !important;
+  width: 90px !important;
+  border: 2px solid transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.carousel .thumb:hover {
+  border-color: #0891b2 !important;
+}
+
+/* Adjust main image container to account for thumbnails */
+.carousel .slider-wrapper {
+  margin-right: 100px !important;
+}
+
+/* Additional styling for better UX */
+.carousel .control-dots {
+  margin: 0;
+  padding: 20px;
+}
+
+.carousel .control-dots .dot {
+  background: #fff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  opacity: 0.8;
+}
+
+.carousel .control-dots .dot.selected {
+  background: #0891b2;
+}
